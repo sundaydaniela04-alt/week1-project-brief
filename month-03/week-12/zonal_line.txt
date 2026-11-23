@@ -1,0 +1,1 @@
+- Mean NDVI per 5 km grid cell ranges from 0.49 (cell 10) to 0.79 (cell 17). The correlation with the share of each cell within 500 m of a river is -0.26 across 19 cells, so there is no strong link between greenness and river proximity at this scale.

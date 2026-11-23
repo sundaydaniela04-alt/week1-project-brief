@@ -1,0 +1,1 @@
+- my_inspect.py: width times resolution is 0.205556 and right minus left is 0.205556, so they agree.

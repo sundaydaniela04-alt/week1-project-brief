@@ -54,3 +54,5 @@ This month I learned that Python is strict about spaces at the start of a line, 
 - Join check: joining wards.csv to the wards layer matched 4 of 12 wards on the first try and still 4 of 12 after cleaning names (strip, uppercase, hyphen to space). Cleaning did not help because wards.csv only has data for 4 wards, so the other 8 have no match. I checked the match count before and after cleaning to find this.
 
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32632 and measured the Uyo LGA area, river length, river reaches per 5 km grid cell and the area within 500 m of a river.
+
+- Week 12: Rasters. Computed NDVI for Uyo LGA and summarised it per 5 km grid cell.

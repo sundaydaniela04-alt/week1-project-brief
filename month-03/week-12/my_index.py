@@ -8,9 +8,12 @@ with rasterio.open("data/raw/uyo_red_b4.tif") as src:
 with rasterio.open("data/raw/uyo_nir_b5.tif") as src:
     nir_raw = src.read(1).astype("float32")
 
-valid = (red_raw > 0) & (nir_raw > 0)
 red = red_raw * 0.0000275 - 0.2
 nir = nir_raw * 0.0000275 - 0.2
+has_data = (red_raw > 0) & (nir_raw > 0)
+valid = has_data & (red > 0) & (nir > 0)
+print("Cells dropped for negative reflectance:", int((has_data & ~valid).sum()))
+
 ndvi = np.full(red.shape, -9999, dtype="float32")
 total = nir + red
 ok = valid & (total != 0)

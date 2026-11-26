@@ -19,6 +19,7 @@ Run get_uyo_data.py first, then my_inspect.py, my_index.py and my_zonal.py in th
 
 ## What went wrong
 - read_values.py first printed a smallest value of -9999.0. That is the nodata value, not a real elevation. Reading with masked=True gave the real smallest value, 138.9 m.
+- My first NDVI run on Uyo gave a maximum of 1.744, which is impossible because NDVI must stay between -1 and 1. Some cells had negative reflectance after scaling. I now leave those cells out of the calculation, and the range is back inside -1 to 1.
 
 ## Limitation of my method
 Cloud cover is reported for the whole Landsat scene, not just Uyo, so some cloud or haze can still sit over my area and lower the NDVI there. Also, one 30 m pixel is too coarse to show small streams or gardens.

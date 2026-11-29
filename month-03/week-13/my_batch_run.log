@@ -1,0 +1,8 @@
+2026-11-29 22:35:36,866  ERROR  Failed on broken_layer.gpkg: 'data/raw/uyo_layers/broken_layer.gpkg' not recognized as being in a supported file format.; It might help to specify the correct driver explicitly by prefixing the file path with '<DRIVER>:', e.g. 'CSV:path'.
+2026-11-29 22:35:36,902  INFO  Reprojected uyo_lga_boundary_utm32n.gpkg: 2 features
+2026-11-29 22:35:36,909  ERROR  Failed on uyo_waterways_analysis_ready.gpkg: layer has no features
+2026-11-29 22:35:36,913  INFO  Finished 3 files in 0.1 seconds
+2026-11-29 22:37:33,044  ERROR  Failed on broken_layer.gpkg: 'data/raw/uyo_layers/broken_layer.gpkg' not recognized as being in a supported file format.; It might help to specify the correct driver explicitly by prefixing the file path with '<DRIVER>:', e.g. 'CSV:path'.
+2026-11-29 22:37:33,045  INFO  Skipping uyo_lga_boundary_utm32n.gpkg, output already exists
+2026-11-29 22:37:33,063  ERROR  Failed on uyo_waterways_analysis_ready.gpkg: layer has no features
+2026-11-29 22:37:33,065  INFO  Finished 3 files in 0.0 seconds

@@ -56,3 +56,4 @@ This month I learned that Python is strict about spaces at the start of a line, 
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32632 and measured the Uyo LGA area, river length, river reaches per 5 km grid cell and the area within 500 m of a river.
 
 - Week 12: Rasters. Computed NDVI for Uyo LGA and summarised it per 5 km grid cell.
+- Week 13: Batch processing. batch_convert.py converts every LGA facility CSV in a folder to a GeoPackage of points and logs each run. egbeda.csv uses different column names (facility, lat, lon), so I rename them in code and leave the raw file untouched.

@@ -58,3 +58,7 @@ This month I learned that Python is strict about spaces at the start of a line, 
 - Week 12: Rasters. Computed NDVI for Uyo LGA and summarised it per 5 km grid cell.
 - Week 13: Batch processing. batch_convert.py converts every LGA facility CSV in a folder to a GeoPackage of points and logs each run. egbeda.csv uses different column names (facility, lat, lon), so I rename them in code and leave the raw file untouched.
 - Week 13: Batch processing. my_batch.py processes every GeoPackage layer in a folder and reprojects it to UTM, and logs each run.
+
+- Week 14: Pipeline. One command builds river reach, elevation and NDVI indicators for Uyo LGA grid cells.
+
+### Month 3 reflection

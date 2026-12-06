@@ -75,7 +75,11 @@ def zonal_mean(polygons, raster_path, out_col, decimals=2):
         shapes = polygons.to_crs(src.crs).geometry
         means = []
         for geom in shapes:
-            cells, _ = mask(src, [geom], crop=True, filled=False)
+            try:
+                cells, _ = mask(src, [geom], crop=True, filled=False)
+            except ValueError:
+                means.append(np.nan)
+                continue
             means.append(float(cells.mean()) if cells.count() > 0 else np.nan)
     polygons[out_col] = np.round(means, decimals)
     return polygons
@@ -84,3 +88,10 @@ def zonal_mean(polygons, raster_path, out_col, decimals=2):
 def clean_name(name):
     """Make a place name comparable: no outer spaces, capitals, no hyphens."""
     return str(name).strip().upper().replace("-", " ")
+
+
+def river_points(rivers):
+    """Return one point on each river reach, as a point layer."""
+    points = rivers[["geometry"]].copy()
+    points["geometry"] = rivers.geometry.representative_point()
+    return points

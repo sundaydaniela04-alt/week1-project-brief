@@ -59,7 +59,7 @@ This month I learned that Python is strict about spaces at the start of a line, 
 - Week 13: Batch processing. batch_convert.py converts every LGA facility CSV in a folder to a GeoPackage of points and logs each run. egbeda.csv uses different column names (facility, lat, lon), so I rename them in code and leave the raw file untouched.
 - Week 13: Batch processing. my_batch.py processes every GeoPackage layer in a folder and reprojects it to UTM, and logs each run.
 
-- Week 14: Pipeline. One command builds river reach, elevation and NDVI indicators for Uyo LGA grid cells.
+- Week 14: Pipeline. One command builds health facility reach, river distance, elevation and NDVI indicators for Uyo area grid cells.
 
 ### Month 3 reflection
 The idea that finally clicked this month is that a script that runs is not the same as a script that is right. My Week 10 join matched only 4 of 12 wards without any error, and in Week 13 a broken file only showed up because I logged it, so now my pipeline logs a warning when a result looks wrong. Putting my functions in one module and letting try and except keep a batch going made my code feel like a tool I can reuse instead of a one-off script. What is still fuzzy is choosing and checking the right coordinate system and building good indicators when the data is thin. My pipeline shows that the mapped rivers cover Uyo LGA poorly and that some cells fall outside my rasters, so it describes river reach but cannot yet say how exposed each place is to flooding.

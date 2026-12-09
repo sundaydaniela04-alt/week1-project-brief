@@ -1,8 +1,9 @@
-2026-12-06 22:57:24,477  INFO  Loaded 19 cells, 40 river reaches
-2026-12-06 22:57:24,481  INFO  Reprojected to EPSG:32632, made 40 river points
-2026-12-06 22:57:24,749  INFO  Analysis complete
-2026-12-06 22:57:24,749  WARNING  1 river points fall outside every cell
-2026-12-06 22:57:24,750  WARNING  Missing values in: ['mean_elev_m']
-2026-12-06 22:57:24,751  INFO  Check passed: every percentage is between 0 and 100
-2026-12-06 22:57:25,237  INFO  Wrote outputs to month-03/week-14/outputs
-2026-12-06 22:57:25,237  INFO  Pipeline finished in 0.8 seconds
+2026-12-09 05:59:05,876  INFO  Loaded 19 cells, 40 river reaches, 90 facilities
+2026-12-09 05:59:05,886  INFO  Reprojected everything to EPSG:32632
+2026-12-09 05:59:07,410  INFO  Analysis complete
+2026-12-09 05:59:07,411  INFO  Check passed: all 90 facilities counted once
+2026-12-09 05:59:07,412  WARNING  Missing values in: ['mean_elev_m']
+2026-12-09 05:59:07,413  INFO  Check passed: every percentage is between 0 and 100
+2026-12-09 05:59:07,413  INFO  7 of 19 cells contain no facility
+2026-12-09 05:59:07,952  INFO  Wrote outputs to month-03/week-14/outputs
+2026-12-09 05:59:07,952  INFO  Pipeline finished in 2.1 seconds

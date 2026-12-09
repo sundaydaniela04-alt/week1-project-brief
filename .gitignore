@@ -1,3 +1,4 @@
 *.tif
 *.TIF
 __pycache__/
+data/raw/GRID3_NGA_health_facilities*

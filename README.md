@@ -9,7 +9,7 @@ Built over twelve months (September 2026 to August 2027) with GeoDev Lab Africa,
 Kindly see the [project brief](docs/01-project-brief.md) for more details.
 
 ## The answer, in one line
-The single mapped river in OpenStreetMap for this area falls entirely outside Uyo LGA (about 1,924 m away), so a 500 m buffer does not reach the boundary. Current OSM data cannot answer the flood-proximity question for Uyo LGA: this is a genuine data gap, documented in [month-1-summary.md](month-1-summary.md).
+Using OpenStreetMap alone, the only mapped river lies about 1,924 m outside Uyo LGA, so a 500 m buffer cannot answer the question (see [month-1-summary.md](month-1-summary.md)). After mentor feedback I replaced it with HydroRIVERS: 40 river reaches (61.2 km) fall inside Uyo LGA, and about 60.6 sq km of the 186.5 sq km LGA (32.5%) lies within 500 m of a mapped river. HydroRIVERS only maps larger rivers, so smaller streams are not included.
 
 ## What we covered in Month 1
 - [Week 1: Project brief](docs/01-project-brief.md)
@@ -18,7 +18,13 @@ The single mapped river in OpenStreetMap for this area falls entirely outside Uy
 - [Week 4: Month 1 summary](month-1-summary.md)
 
 ## Study area map
-![Buffer map from the Week 4 analysis](river_buffer_map.png)
+Week 4 (OpenStreetMap only): the single mapped river lies outside the LGA.
+
+![Week 4: OSM river buffer vs Uyo LGA boundary](river_buffer_map.png)
+
+Follow-up (HydroRIVERS): river reaches inside the LGA with a 500 m buffer.
+
+![HydroRIVERS 500 m buffer vs Uyo LGA boundary](hydrorivers_buffer_map.png)
 
 ## Month 2: development environment and early Python
 

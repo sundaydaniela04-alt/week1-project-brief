@@ -1,33 +1,24 @@
+# Daniela Sunday, Pod 3
+
 # Uyo Flood Exposure Mapping
 
-A ward-level analysis of flood risk in Uyo LGA, Akwa Ibom State, based on proximity to rivers and streams.
+Which wards in Uyo LGA, Akwa Ibom State, fall within 500 metres of a mapped river or stream, and how does each ward's exposed area compare, to identify which wards should be prioritised for flood mitigation planning?
 
-**GeoDev Lab Africa, Cohort One.** Daniela
+Built over twelve months (September 2026 to August 2027) with GeoDev Lab Africa, Cohort One.
 
----
-
-## The question
-
-> Which wards in Uyo LGA, Akwa Ibom State, fall within 500 metres of a mapped river or stream, and how does each ward's exposed area compare — to identify which wards should be prioritised for flood mitigation planning?
-
-## What's in here
-
-- [docs/01-project-brief.md](docs/01-project-brief.md) — Week 1: the question, study area, and datasets with source links
-- [docs/02-data-notes.md](docs/02-data-notes.md) — Week 2: what was downloaded, feature count, columns, and gaps found
-- [docs/03-data-preparation.md](docs/03-data-preparation.md) — Week 3: CRS reprojection, clipping to the real Uyo LGA boundary, and the five quality checks
-- [month-1-summary.md](month-1-summary.md) — Week 4: the spatial analysis (500m buffer + intersection), what I expected vs. what I got, and what data is still needed
-- `uyo_waterways_analysis_ready.gpkg` — the analysis-ready waterway data
-- `uyo_lga_boundary_utm32n.gpkg` — the verified Uyo LGA boundary
-- `river_buffer_map.png` — the map from Week 4's analysis
+Kindly see the [project brief](docs/01-project-brief.md) for more details.
 
 ## The answer, in one line
+The single mapped river in OpenStreetMap for this area falls entirely outside Uyo LGA (about 1,924 m away), so a 500 m buffer does not reach the boundary. Current OSM data cannot answer the flood-proximity question for Uyo LGA: this is a genuine data gap, documented in [month-1-summary.md](month-1-summary.md).
 
-The single mapped river in OpenStreetMap for this area falls entirely outside Uyo LGA (~1,924m away), so a 500m buffer does not reach the boundary. This means current OSM data cannot answer the flood-proximity question for Uyo LGA — a genuine data gap, documented in month-1-summary.md.
+## What we covered in Month 1
+- [Week 1: Project brief](docs/01-project-brief.md)
+- [Week 2: Data notes](docs/02-data-notes.md)
+- [Week 3: Data preparation](docs/03-data-preparation.md)
+- [Week 4: Month 1 summary](month-1-summary.md)
 
----
-
-Daniela · GeoDev Lab Africa
-Learn. Build. Collaborate. Transform.
+## Study area map
+![Buffer map from the Week 4 analysis](river_buffer_map.png)
 
 ## Month 2: development environment and early Python
 
